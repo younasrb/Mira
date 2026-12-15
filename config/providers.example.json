@@ -1,0 +1,20 @@
+{
+  "providers": {
+    "groq": {
+      "base_url": "https://api.groq.com/openai/v1",
+      "api_key": "PASTE_GROQ_KEY",
+      "models": { "fast": "COPY_MODEL_ID_FROM_GROQ", "smart": "COPY_MODEL_ID_FROM_GROQ" }
+    },
+    "openrouter": {
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key": "PASTE_OPENROUTER_KEY",
+      "models": { "fast": "COPY_MODEL_ID_FROM_OPENROUTER", "smart": "COPY_MODEL_ID_FROM_OPENROUTER" }
+    },
+    "cerebras": {
+      "base_url": "https://api.cerebras.ai/v1",
+      "api_key": "PASTE_CEREBRAS_KEY",
+      "models": { "fast": "COPY_MODEL_ID_FROM_CEREBRAS" }
+    }
+  },
+  "provider_order": ["groq", "cerebras", "openrouter"]
+}
